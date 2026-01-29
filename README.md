@@ -15,14 +15,14 @@ Designed to showcase menus, services, and restaurant details with an elegant and
 <br />
 
 <!-- 🚀 LIVE DEMO -->
-[![Live Demo](https://img.shields.io/badge/Live%20Demo-View%20Project-brightgreen)](https://your-deployed-link.com)
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-View%20Project-brightgreen)]([https://your-deployed-link.com](https://sunny-restuarent.vercel.app/))
 
 ---
 
 ## 🚀 Live Demo
 
 Check out the deployed project here:  
-👉 [Sunny Restaurant Website](https://your-deployed-link.com)
+👉 [Sunny Restaurant Website]([https://your-deployed-link.com](https://sunny-restuarent.vercel.app/))
 
 ---
 
